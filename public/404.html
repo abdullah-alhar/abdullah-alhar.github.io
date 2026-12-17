@@ -25,7 +25,8 @@
       --border: #23242c;
       --text: #f2f0ea;
       --muted: #a9a9b3;
-      --lime: #c6ff3d;
+      --accent: #ff9a3d;
+  --accent-rgb: 255, 154, 61;
       --ink: #0b0c10;
       --font-display: 'Space Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
       --font-body: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -66,12 +67,12 @@
     }
 
     :focus-visible {
-      outline: 2px solid var(--lime);
+      outline: 2px solid var(--accent);
       outline-offset: 3px;
     }
 
     ::selection {
-      background: var(--lime);
+      background: var(--accent);
       color: var(--ink);
     }
 
@@ -103,7 +104,7 @@
     }
 
     .logo span {
-      color: var(--lime);
+      color: var(--accent);
     }
 
     .header-note {
@@ -132,7 +133,7 @@
       line-height: 0.85;
       letter-spacing: -0.06em;
       color: transparent;
-      -webkit-text-stroke: 2px var(--lime);
+      -webkit-text-stroke: 2px var(--accent);
       user-select: none;
     }
 
@@ -197,7 +198,7 @@
     }
 
     .terminal .p {
-      color: var(--lime);
+      color: var(--accent);
     }
 
     .terminal .err {
@@ -214,7 +215,7 @@
       height: 1em;
       margin-left: 3px;
       vertical-align: -2px;
-      background: var(--lime);
+      background: var(--accent);
       animation: blink 1s steps(1) infinite;
     }
 
@@ -252,8 +253,8 @@
       height: 18px;
     }
 
-    .btn-lime {
-      background: var(--lime);
+    .btn-accent {
+      background: var(--accent);
       color: var(--ink);
     }
 
@@ -263,19 +264,19 @@
     }
 
     @media (hover: hover) and (pointer: fine) {
-      .btn-lime:hover {
+      .btn-accent:hover {
         background: var(--text);
         translate: 0 -2px;
       }
 
       .btn-ghost:hover {
-        border-color: var(--lime);
-        color: var(--lime);
+        border-color: var(--accent);
+        color: var(--accent);
         translate: 0 -2px;
       }
 
       .links a:hover {
-        color: var(--lime);
+        color: var(--accent);
       }
     }
 
@@ -313,7 +314,7 @@
     }
 
     .footer-inner a {
-      color: var(--lime);
+      color: var(--accent);
       font-weight: 600;
       text-decoration: none;
     }
@@ -399,7 +400,7 @@
         </div>
 
         <div class="actions">
-          <a href="/" class="btn btn-lime">
+          <a href="/" class="btn btn-accent">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M3 10.5 12 3l9 7.5" />
               <path d="M5 9.5V21h14V9.5" />

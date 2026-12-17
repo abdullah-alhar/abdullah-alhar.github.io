@@ -52,7 +52,7 @@ export default function Hero() {
             </span>
             <span className="line-mask" aria-hidden="true">
               <motion.span className="line-inner" variants={lineChild}>
-                that <span className="text-lime">think.</span>
+                that <span className="text-accent">think.</span>
               </motion.span>
             </span>
           </motion.h1>
@@ -74,7 +74,7 @@ export default function Hero() {
             transition={{ duration: 0.7, ease: EASE, delay: 0.54 }}
           >
             <Magnetic>
-              <a className="btn btn-lime btn-lg" href="#work">
+              <a className="btn btn-accent btn-lg" href="#work">
                 See my work <ArrowDownIcon />
               </a>
             </Magnetic>

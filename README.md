@@ -70,7 +70,7 @@ src/
 - Scroll reveals fade, rise and slightly scale sections once (`whileInView`, ease `cubic-bezier(0.2, 0.8, 0.2, 1)`).
 - Hero lines slide up from a mask, staggered by 0.1s.
 - Project cards tilt in 3D toward the pointer (max 8deg, perspective 1000px) with a soft glare, desktop fine pointers only.
-- The two hero circles (one outline, one solid lime) move with scroll at different speeds (small parallax).
+- The hero portrait circle and the solid amber accent circle move with scroll at different speeds (small parallax).
 - Main buttons are magnetic on desktop only. The browser's normal cursor is kept everywhere.
 - `prefers-reduced-motion` turns off tilt, parallax, magnetic buttons, ticker, floating circles and menu/lightbox motion.
 - Real links/buttons, visible focus styles, a skip link, focus trapping and Escape close on the lightbox, and an aria-live contact status.

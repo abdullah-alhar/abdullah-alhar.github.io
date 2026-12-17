@@ -66,7 +66,7 @@ export default function Navbar() {
           </a>
           <span className="nav-cta">
             <Magnetic>
-              <a className="btn btn-lime btn-sm" href="#contact">
+              <a className="btn btn-accent btn-sm" href="#contact">
                 Let's talk
               </a>
             </Magnetic>
@@ -109,7 +109,7 @@ export default function Navbar() {
               <a className="btn btn-ghost btn-lg" href={resumeUrl} target="_blank" rel="noopener noreferrer">
                 Resume <ExternalLinkIcon />
               </a>
-              <a className="btn btn-lime btn-lg" href="#contact" onClick={close}>
+              <a className="btn btn-accent btn-lg" href="#contact" onClick={close}>
                 Let's talk
               </a>
             </div>

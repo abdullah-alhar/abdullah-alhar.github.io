@@ -1,6 +1,6 @@
 /* =========================================================
    Abdullah Alhar — portfolio
-   Dark, one lime accent, Space Grotesk + Inter
+   Dark, one warm amber accent, Space Grotesk + Inter
    ========================================================= */
 
 :root {
@@ -10,7 +10,8 @@
   --border: #23242c;
   --text: #f2f0ea;
   --muted: #a9a9b3;
-  --lime: #c6ff3d;
+  --accent: #ff9a3d;
+  --accent-rgb: 255, 154, 61;
   --ink: #0b0c10;
   --danger: #ffb4a8;
 
@@ -94,12 +95,12 @@ ol {
 }
 
 ::selection {
-  background: var(--lime);
+  background: var(--accent);
   color: var(--ink);
 }
 
 :focus-visible {
-  outline: 2px solid var(--lime);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 
@@ -137,7 +138,7 @@ section[id] {
   z-index: 2000;
   padding: 10px 18px;
   border-radius: 999px;
-  background: var(--lime);
+  background: var(--accent);
   color: var(--ink);
   font-size: 0.9rem;
   font-weight: 600;
@@ -218,8 +219,8 @@ section[id] {
   font-size: 1rem;
 }
 
-.btn-lime {
-  background: var(--lime);
+.btn-accent {
+  background: var(--accent);
   color: var(--ink);
 }
 
@@ -235,14 +236,14 @@ section[id] {
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .btn-lime:hover {
+  .btn-accent:hover {
     background: var(--text);
     translate: 0 -2px;
   }
 
   .btn-ghost:hover {
-    border-color: var(--lime);
-    color: var(--lime);
+    border-color: var(--accent);
+    color: var(--accent);
     translate: 0 -2px;
   }
 }
@@ -283,7 +284,7 @@ section[id] {
 }
 
 .logo span {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .nav-links {
@@ -328,7 +329,7 @@ section[id] {
 }
 
 .nav-resume:hover {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .menu-button {
@@ -347,8 +348,8 @@ section[id] {
 }
 
 .menu-button:hover {
-  border-color: var(--lime);
-  color: var(--lime);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .menu-button svg {
@@ -392,7 +393,7 @@ section[id] {
 }
 
 .mobile-links a:hover {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .mobile-menu-foot {
@@ -448,8 +449,8 @@ section[id] {
   will-change: transform;
 }
 
-.text-lime {
-  color: var(--lime);
+.text-accent {
+  color: var(--accent);
 }
 
 .hero-lead {
@@ -505,7 +506,7 @@ section[id] {
 
 .hero-portrait {
   padding: 10px;
-  border: 1.5px solid var(--lime);
+  border: 1.5px solid var(--accent);
   background: var(--surface);
   box-shadow: 0 30px 60px -34px rgba(0, 0, 0, 0.8);
 }
@@ -519,7 +520,7 @@ section[id] {
 }
 
 .hero-circle--solid {
-  background: var(--lime);
+  background: var(--accent);
   animation-duration: 5.2s;
   animation-delay: -2.4s;
 }
@@ -580,7 +581,7 @@ section[id] {
   height: 8px;
   flex: none;
   border-radius: 50%;
-  background: var(--lime);
+  background: var(--accent);
 }
 
 @keyframes ticker-scroll {
@@ -628,8 +629,8 @@ section[id] {
 }
 
 .filter-btn[aria-pressed='true'] {
-  background: var(--lime);
-  border-color: var(--lime);
+  background: var(--accent);
+  border-color: var(--accent);
   color: var(--ink);
   font-weight: 600;
 }
@@ -784,7 +785,7 @@ section[id] {
 @media (hover: hover) and (pointer: fine) {
   .project-card:hover {
     translate: 0 -6px;
-    border-color: var(--lime);
+    border-color: var(--accent);
     box-shadow: 0 24px 42px -26px rgba(0, 0, 0, 0.7);
   }
 
@@ -794,13 +795,13 @@ section[id] {
 
   .project-card:hover .project-arrow,
   .project-link:focus-visible .project-arrow {
-    background: var(--lime);
-    border-color: var(--lime);
+    background: var(--accent);
+    border-color: var(--accent);
     color: var(--ink);
   }
 
   .project-link:hover {
-    color: var(--lime);
+    color: var(--accent);
   }
 }
 
@@ -907,20 +908,20 @@ section[id] {
   left: 0;
   width: 11px;
   height: 11px;
-  border: 2px solid var(--lime);
+  border: 2px solid var(--accent);
   border-radius: 50%;
   background: var(--surface);
 }
 
 .timeline-item--current .timeline-dot {
-  background: var(--lime);
-  box-shadow: 0 0 0 4px rgba(198, 255, 61, 0.14);
+  background: var(--accent);
+  box-shadow: 0 0 0 4px rgba(var(--accent-rgb), 0.14);
 }
 
 .timeline-period {
   display: inline-block;
   margin-bottom: 6px;
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.74rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -955,8 +956,8 @@ section[id] {
   margin-top: 10px;
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(198, 255, 61, 0.1);
-  color: var(--lime);
+  background: rgba(var(--accent-rgb), 0.1);
+  color: var(--accent);
   font-size: 0.76rem;
   font-weight: 600;
   line-height: 1.3;
@@ -1008,8 +1009,8 @@ section[id] {
   height: 48px;
   flex: none;
   border-radius: 16px;
-  background: rgba(198, 255, 61, 0.1);
-  color: var(--lime);
+  background: rgba(var(--accent-rgb), 0.1);
+  color: var(--accent);
 }
 
 .award-icon svg {
@@ -1033,7 +1034,7 @@ section[id] {
 .award-badge {
   padding: 4px 10px;
   border-radius: 999px;
-  background: var(--lime);
+  background: var(--accent);
   color: var(--ink);
   font-size: 0.68rem;
   font-weight: 700;
@@ -1058,7 +1059,7 @@ section[id] {
 
 @media (hover: hover) and (pointer: fine) {
   .award-card:hover {
-    border-color: rgba(198, 255, 61, 0.5);
+    border-color: rgba(var(--accent-rgb), 0.5);
     translate: 0 -4px;
   }
 }
@@ -1145,7 +1146,7 @@ section[id] {
   gap: 5px;
   padding: 5px 9px;
   border-radius: 999px;
-  background: var(--lime);
+  background: var(--accent);
   color: var(--ink);
   font-size: 0.66rem;
   font-weight: 700;
@@ -1186,7 +1187,7 @@ section[id] {
 .cert-trigger:hover .cert-zoom,
 .cert-trigger:focus-visible .cert-zoom {
   opacity: 1;
-  background: var(--lime);
+  background: var(--accent);
   color: var(--ink);
 }
 
@@ -1234,7 +1235,7 @@ section[id] {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.78rem;
   font-weight: 600;
   text-decoration: none;
@@ -1317,7 +1318,7 @@ section[id] {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: var(--lime);
+  color: var(--accent);
   font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
@@ -1353,8 +1354,8 @@ section[id] {
 }
 
 .lightbox-close:hover {
-  background: var(--lime);
-  border-color: var(--lime);
+  background: var(--accent);
+  border-color: var(--accent);
   color: var(--ink);
 }
 
@@ -1372,7 +1373,7 @@ section[id] {
   gap: clamp(28px, 5vw, 56px);
   padding: clamp(24px, 4.5vw, 56px);
   border-radius: var(--radius);
-  background: var(--lime);
+  background: var(--accent);
   color: var(--ink);
 }
 
@@ -1434,7 +1435,7 @@ section[id] {
 .contact-social:hover {
   background: var(--ink);
   border-color: var(--ink);
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .contact-social svg {
@@ -1513,8 +1514,8 @@ section[id] {
 .field input:focus,
 .field textarea:focus {
   outline: none;
-  border-color: var(--lime);
-  box-shadow: 0 0 0 3px rgba(198, 255, 61, 0.18);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(var(--accent-rgb), 0.18);
 }
 
 .hp {
@@ -1542,7 +1543,7 @@ section[id] {
 }
 
 .form-status.success {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .form-status.error {
@@ -1591,8 +1592,8 @@ section[id] {
 }
 
 .footer-icon:hover {
-  border-color: var(--lime);
-  background: var(--lime);
+  border-color: var(--accent);
+  background: var(--accent);
   color: var(--ink);
 }
 
@@ -1615,7 +1616,7 @@ section[id] {
 }
 
 .footer-top:hover {
-  color: var(--lime);
+  color: var(--accent);
 }
 
 .footer-top svg {

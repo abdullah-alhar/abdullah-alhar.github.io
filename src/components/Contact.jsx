@@ -183,7 +183,7 @@ export default function Contact() {
             </div>
 
             <Magnetic className="contact-submit-wrap" strength={0.12} max={6}>
-              <button type="submit" className="btn btn-lime btn-lg contact-submit" disabled={sending}>
+              <button type="submit" className="btn btn-accent btn-lg contact-submit" disabled={sending}>
                 {sending ? 'Sending…' : 'Send message'}
                 {!sending && <SendIcon />}
               </button>
