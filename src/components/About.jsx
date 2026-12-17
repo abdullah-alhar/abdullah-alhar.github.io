@@ -41,18 +41,7 @@ export default function About() {
             </Reveal>
           </div>
 
-          <Reveal as="figure" className="about-photo" delay={0.1}>
-            <img
-              src="/assets/profile.jpg"
-              alt="Abdullah Alhar, BSc IT student at SLIIT"
-              width={941}
-              height={1672}
-              loading="lazy"
-              decoding="async"
-            />
-          </Reveal>
-
-          <Reveal as="aside" className="timeline-card" delay={0.16} aria-label="Education">
+          <Reveal as="aside" className="timeline-card" delay={0.12} aria-label="Education">
             <div className="timeline-head">
               <h3>Education</h3>
               <span>2024 – Present</span>

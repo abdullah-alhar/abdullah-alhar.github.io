@@ -5,7 +5,6 @@ export default function HeroVisual({ reduced, outlineY, solidY }) {
   return (
     <motion.div
       className="hero-visual"
-      aria-hidden="true"
       data-testid="hero-fallback"
       initial={reduced ? false : { opacity: 0, scale: 0.96 }}
       animate={{ opacity: 1, scale: 1 }}
@@ -13,14 +12,23 @@ export default function HeroVisual({ reduced, outlineY, solidY }) {
     >
       <div className="hero-stage">
         <motion.div
-          className="hero-circle-wrap hero-circle-wrap--outline"
+          className="hero-circle-wrap hero-circle-wrap--portrait"
           style={reduced ? undefined : { y: outlineY }}
         >
-          <div className="hero-circle hero-circle--outline" />
+          <div className="hero-circle hero-portrait">
+            <img
+              src="/assets/profile.jpg"
+              alt="Abdullah Alhar"
+              width={941}
+              height={1672}
+              decoding="async"
+            />
+          </div>
         </motion.div>
         <motion.div
           className="hero-circle-wrap hero-circle-wrap--solid"
           style={reduced ? undefined : { y: solidY }}
+          aria-hidden="true"
         >
           <div className="hero-circle hero-circle--solid" />
         </motion.div>

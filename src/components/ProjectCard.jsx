@@ -3,30 +3,13 @@ import TiltCard from './TiltCard';
 import { ArrowUpRightIcon } from './Icons';
 
 export default function ProjectCard({ project }) {
-  const {
-    id,
-    title,
-    categoryLabel,
-    summary,
-    tags,
-    code,
-    image,
-    alt,
-    width,
-    height,
-    tone,
-    stat,
-    statLabel,
-    subStat,
-    size,
-  } = project;
-  const isLime = tone === 'lime';
+  const { id, title, categoryLabel, summary, tags, code, image, alt, width, height } = project;
 
   return (
     <TiltCard
       as="article"
       layout
-      className={`project-card project-card--${id}${size === 'wide' ? ' project-card--wide' : ''}${isLime ? ' project-card--lime' : ''}`}
+      className={`project-card project-card--${id}`}
       aria-labelledby={`project-title-${id}`}
       initial={{ opacity: 0, y: 24 }}
       animate={{ opacity: 1, y: 0 }}
@@ -38,18 +21,6 @@ export default function ProjectCard({ project }) {
       </div>
 
       <div className="project-body">
-        {isLime && (
-          <div className="project-metric" aria-label={`${stat} ${statLabel}, ${subStat}`}>
-            <span className="project-metric-value" aria-hidden="true">
-              {stat}
-            </span>
-            <span className="project-metric-label" aria-hidden="true">
-              {statLabel}
-              <span>{subStat}</span>
-            </span>
-          </div>
-        )}
-
         <h3 id={`project-title-${id}`}>{title}</h3>
         <p className="project-summary">{summary}</p>
 

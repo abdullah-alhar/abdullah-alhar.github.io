@@ -33,10 +33,6 @@ export const projects = [
     height: 750,
     image: '/assets/malaria.jpg',
     alt: 'Malaria Cell Image Classifier cells and prediction output',
-    tone: 'lime',
-    stat: '94.2%',
-    statLabel: 'test accuracy',
-    subStat: '0.975 ROC-AUC',
   },
   {
     id: 'student-registration',
