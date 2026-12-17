@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#0B0C10" />
+  <title>Page not found | Abdullah Alhar</title>
+  <meta name="description" content="This page doesn't exist. Head back to Abdullah Alhar's portfolio." />
+
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --surface: #13141a;
+      --border: #23242c;
+      --text: #f2f0ea;
+      --muted: #a9a9b3;
+      --lime: #c6ff3d;
+      --ink: #0b0c10;
+      --font-display: 'Space Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-body: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    svg {
+      display: block;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--lime);
+      outline-offset: 3px;
+    }
+
+    ::selection {
+      background: var(--lime);
+      color: var(--ink);
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 1280px;
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .logo {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--lime);
+    }
+
+    .header-note {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding: 56px 0 72px;
+    }
+
+    .error-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      align-items: center;
+      gap: clamp(32px, 6vw, 96px);
+    }
+
+    .code {
+      font-family: var(--font-display);
+      font-size: clamp(7rem, 24vw, 13rem);
+      font-weight: 700;
+      line-height: 0.85;
+      letter-spacing: -0.06em;
+      color: transparent;
+      -webkit-text-stroke: 2px var(--lime);
+      user-select: none;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--lime);
+    }
+
+    h1 {
+      margin: 16px 0 16px;
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3.3rem);
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      color: var(--text);
+    }
+
+    .lead {
+      max-width: 46ch;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    .terminal {
+      max-width: 520px;
+      margin-top: 32px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: var(--surface);
+    }
+
+    .terminal-bar {
+      display: flex;
+      gap: 6px;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .terminal-bar span {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--border);
+    }
+
+    .terminal pre {
+      padding: 16px 18px 18px;
+      font-family: var(--font-body);
+      font-size: 0.86rem;
+      line-height: 1.9;
+      color: var(--muted);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .terminal .p {
+      color: var(--lime);
+    }
+
+    .terminal .err {
+      color: #ffb4a8;
+    }
+
+    .terminal .ok {
+      color: var(--text);
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 7px;
+      height: 1em;
+      margin-left: 3px;
+      vertical-align: -2px;
+      background: var(--lime);
+      animation: blink 1s steps(1) infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 0 26px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1;
+      text-decoration: none;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, translate 0.25s var(--ease);
+    }
+
+    .btn svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .btn-lime {
+      background: var(--lime);
+      color: var(--ink);
+    }
+
+    .btn-ghost {
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .btn-lime:hover {
+        background: var(--text);
+        translate: 0 -2px;
+      }
+
+      .btn-ghost:hover {
+        border-color: var(--lime);
+        color: var(--lime);
+        translate: 0 -2px;
+      }
+
+      .links a:hover {
+        color: var(--lime);
+      }
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 20px;
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .links a {
+      display: inline-block;
+      padding: 4px 0;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    footer {
+      padding: 28px 0 calc(28px + env(safe-area-inset-bottom, 0px));
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+
+    .footer-inner a {
+      color: var(--lime);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    @media (max-width: 860px) {
+      .error-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .code {
+        font-size: clamp(6.5rem, 34vw, 10rem);
+      }
+
+      h1 {
+        font-size: clamp(1.9rem, 8vw, 2.6rem);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        padding-inline: 20px;
+      }
+
+      .header-inner {
+        height: 64px;
+      }
+
+      main {
+        padding: 40px 0 56px;
+      }
+
+      .actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cursor {
+        animation: none;
+      }
+
+      .btn {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap header-inner">
+      <a href="/" class="logo" aria-label="Abdullah Alhar home">abdullah<span>.</span></a>
+      <span class="header-note">404</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap error-grid">
+      <div class="code" aria-hidden="true">404</div>
+
+      <div>
+        <span class="eyebrow">Page not found</span>
+        <h1>This page took a wrong turn.</h1>
+        <p class="lead">
+          The link might be broken or the page moved. Everything else is still here, so head back home or jump
+          to one of the sections below.
+        </p>
+
+        <div class="terminal" role="img" aria-label="Terminal showing the page could not be found">
+          <div class="terminal-bar" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <pre aria-hidden="true"><span class="p">$</span> curl abdullah-alhar.github.io<span id="path">/this-page</span>
+<span class="err">✗ 404 Not Found</span>
+<span class="p">$</span> cd ~/portfolio
+<span class="ok">✓ found: home, work, about, awards</span><span class="cursor"></span></pre>
+        </div>
+
+        <div class="actions">
+          <a href="/" class="btn btn-lime">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5" />
+              <path d="M5 9.5V21h14V9.5" />
+            </svg>
+            Back to home
+          </a>
+          <a href="/#work" class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m8 6-6 6 6 6" />
+              <path d="m16 6 6 6-6 6" />
+            </svg>
+            See my work
+          </a>
+        </div>
+
+        <nav aria-label="Portfolio sections">
+          <ul class="links">
+            <li><a href="/#work">Work</a></li>
+            <li><a href="/#about">About</a></li>
+            <li><a href="/#awards">Awards</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <p>© 2026 Abdullah Alhar.</p>
+      <p><a href="/">abdullah-alhar.github.io</a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var path = document.getElementById('path');
+      if (path) path.textContent = window.location.pathname || '/';
+    })();
+  </script>
+</body>
+
+</html>
