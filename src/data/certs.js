@@ -1,14 +1,5 @@
 export const certs = [
   {
-    id: 'code-night',
-    title: 'Code Night - N3:GO Excellence Award',
-    issuer: 'SLIIT Mozilla Campus Club',
-    date: 'Aug 2026',
-    image: '/assets/certificates/code-night.jpg',
-    alt: 'Code Night - N3:GO Excellence Award certificate',
-    winner: true,
-  },
-  {
     id: 'git-github',
     title: 'Git & GitHub 101 Workshop',
     issuer: 'Software Engineering Student Community, SLIIT',

@@ -97,9 +97,9 @@ describe('portfolio', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await user.click(screen.getByRole('button', { name: /enlarge certificate: code night/i }));
+    await user.click(screen.getByRole('button', { name: /enlarge certificate: git & github/i }));
 
-    const dialog = await screen.findByRole('dialog', { name: /code night - n3:go excellence award/i });
+    const dialog = await screen.findByRole('dialog', { name: /git & github 101 workshop/i });
     expect(dialog).toBeInTheDocument();
     expect(within(dialog).getByRole('button', { name: /close certificate/i })).toHaveFocus();
 

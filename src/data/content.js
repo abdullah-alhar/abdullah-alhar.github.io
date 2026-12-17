@@ -53,14 +53,6 @@ export const education = [
 
 export const awards = [
   {
-    id: 'code-night',
-    icon: 'trophy',
-    badge: 'Winner',
-    meta: 'Aug 2026',
-    title: 'Code Night N3:GO Excellence Award',
-    detail: 'SLIIT Mozilla Campus Club',
-  },
-  {
     id: 'deans-list',
     icon: 'star',
     badge: null,
