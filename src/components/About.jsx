@@ -41,24 +41,23 @@ export default function About() {
             </Reveal>
           </div>
 
-          <Reveal as="aside" className="timeline-card" delay={0.12} aria-label="Education">
-            <div className="timeline-head">
+          <Reveal as="aside" className="education-card" delay={0.12} aria-label="Education">
+            <div className="education-head">
               <h3>Education</h3>
               <span>2024 – Present</span>
             </div>
 
-            <ol className="timeline">
+            <ol className="education-list">
               {education.map((item) => (
                 <li
-                  className={`timeline-item${item.current ? ' timeline-item--current' : ''}`}
+                  className={`education-item${item.current ? ' education-item--current' : ''}`}
                   key={item.title}
                 >
-                  <span className="timeline-dot" aria-hidden="true" />
-                  <span className="timeline-period">{item.period}</span>
+                  <span className="education-period">{item.period}</span>
                   <h4>{item.title}</h4>
-                  {item.detail && <p className="timeline-detail">{item.detail}</p>}
-                  <p className="timeline-place">{item.place}</p>
-                  {item.note && <p className="timeline-note">{item.note}</p>}
+                  {item.detail && <p className="education-detail">{item.detail}</p>}
+                  <p className="education-place">{item.place}</p>
+                  {item.note && <p className="education-note">{item.note}</p>}
                 </li>
               ))}
             </ol>

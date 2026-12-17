@@ -30,8 +30,7 @@ export default function Hero() {
     offset: ['start start', 'end start'],
   });
 
-  const outlineY = useTransform(scrollYProgress, [0, 1], [0, 80]);
-  const solidY = useTransform(scrollYProgress, [0, 1], [0, -56]);
+  const cardY = useTransform(scrollYProgress, [0, 1], [0, 56]);
 
   return (
     <section className="hero" id="home" ref={sectionRef} aria-labelledby="hero-title">
@@ -101,7 +100,7 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        <HeroVisual reduced={reducedMotion} outlineY={outlineY} solidY={solidY} />
+        <HeroVisual reduced={reducedMotion} cardY={cardY} />
       </div>
     </section>
   );

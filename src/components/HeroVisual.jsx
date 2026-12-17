@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { EASE } from '../lib/motion';
 
-export default function HeroVisual({ reduced, outlineY, solidY }) {
+export default function HeroVisual({ reduced, cardY }) {
   return (
     <motion.div
       className="hero-visual"
@@ -12,25 +12,36 @@ export default function HeroVisual({ reduced, outlineY, solidY }) {
     >
       <div className="hero-stage">
         <motion.div
-          className="hero-circle-wrap hero-circle-wrap--portrait"
-          style={reduced ? undefined : { y: outlineY }}
+          className="id-badge-wrap"
+          style={reduced ? undefined : { y: cardY }}
         >
-          <div className="hero-circle hero-portrait">
-            <img
-              src="/assets/profile.jpg"
-              alt="Abdullah Alhar"
-              width={941}
-              height={1672}
-              decoding="async"
-            />
+          <div className="id-lanyard" aria-hidden="true">
+            <span className="id-lanyard-strap id-lanyard-strap--left" />
+            <span className="id-lanyard-strap id-lanyard-strap--right" />
+            <span className="id-lanyard-clip" />
           </div>
-        </motion.div>
-        <motion.div
-          className="hero-circle-wrap hero-circle-wrap--solid"
-          style={reduced ? undefined : { y: solidY }}
-          aria-hidden="true"
-        >
-          <div className="hero-circle hero-circle--solid" />
+
+          <div className="id-badge">
+            <span className="id-badge-slot" aria-hidden="true" />
+
+            <div className="id-badge-photo">
+              <img
+                src="/assets/profile.jpg"
+                alt="Abdullah Alhar"
+                width={941}
+                height={1672}
+                decoding="async"
+              />
+            </div>
+
+            <div className="id-badge-info">
+              <div>
+                <p className="id-badge-name">Abdullah Alhar</p>
+                <p className="id-badge-role">BSc IT · Artificial Intelligence</p>
+              </div>
+              <span className="id-badge-school">SLIIT</span>
+            </div>
+          </div>
         </motion.div>
       </div>
     </motion.div>

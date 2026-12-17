@@ -153,9 +153,9 @@ describe('portfolio', () => {
     });
   });
 
-  it('shows the profile photo inside the hero circle', () => {
+  it('shows the profile photo on the hanging ID badge in the hero', () => {
     const { container } = render(<App />);
-    const photo = container.querySelector('.hero-visual .hero-portrait img');
+    const photo = container.querySelector('.hero-visual .id-badge img');
 
     expect(photo).toBeInTheDocument();
     expect(photo).toHaveAttribute('src', '/assets/profile.jpg');

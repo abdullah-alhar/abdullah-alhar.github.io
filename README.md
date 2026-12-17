@@ -63,16 +63,16 @@ src/
 
 - Projects (cards, filters, tags, links, images): `src/data/projects.js`
 - Certificates (thumbnails, issuer, dates, verify links): `src/data/certs.js`
-- Socials, resume path, nav, ticker skills, education timeline, awards: `src/data/content.js`
+- Socials, resume path, nav, ticker skills, education history, awards: `src/data/content.js`
 
 ## Motion and accessibility
 
 - Scroll reveals fade, rise and slightly scale sections once (`whileInView`, ease `cubic-bezier(0.2, 0.8, 0.2, 1)`).
 - Hero lines slide up from a mask, staggered by 0.1s.
 - Project cards tilt in 3D toward the pointer (max 8deg, perspective 1000px) with a soft glare, desktop fine pointers only.
-- The hero portrait circle and the solid amber accent circle move with scroll at different speeds (small parallax).
+- The hanging ID badge in the hero sways gently and moves with scroll (small parallax).
 - Main buttons are magnetic on desktop only. The browser's normal cursor is kept everywhere.
-- `prefers-reduced-motion` turns off tilt, parallax, magnetic buttons, ticker, floating circles and menu/lightbox motion.
+- `prefers-reduced-motion` turns off tilt, parallax, magnetic buttons, ticker, badge sway and menu/lightbox motion.
 - Real links/buttons, visible focus styles, a skip link, focus trapping and Escape close on the lightbox, and an aria-live contact status.
 
 ## Deployment (GitHub Pages)
