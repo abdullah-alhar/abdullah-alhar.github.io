@@ -43,7 +43,6 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: EASE }}
           >
-            <span className="pulse-dot" aria-hidden="true" />
             Open to internships in 2026
           </motion.p>
 

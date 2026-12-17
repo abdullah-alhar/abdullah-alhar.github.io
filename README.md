@@ -8,7 +8,6 @@ Built with Vite, React and Framer Motion, and deployed to GitHub Pages with GitH
 
 - **Vite** + **React** + **JavaScript (JSX)**
 - **Framer Motion** for section reveals, hero line masks, layout animations, shared-layout lightbox and the mobile menu
-- **three**, **@react-three/fiber** and **@react-three/drei** for the lazy-loaded 3D hero object (falls back to CSS circles on small screens, before load, when WebGL is unavailable and under reduced motion)
 - **@emailjs/browser** for the contact form
 - Google Fonts: **Space Grotesk** (headings) and **Inter** (body)
 - One global stylesheet: `src/styles/global.css`
@@ -52,9 +51,9 @@ src/
     content.js              socials, resume URL, nav links, ticker skills, education, awards
   hooks/useMediaQuery.js    reduced-motion and fine-pointer media queries
   lib/motion.js             shared easing
-  components/               Navbar, Hero, HeroVisual, HeroScene (3D), Ticker, Work,
-                            ProjectCard, TiltCard, About, Awards, Lightbox, Contact,
-                            Footer, Magnetic, CustomCursor, Reveal, Icons
+  components/               Navbar, Hero, HeroVisual, Ticker, Work, ProjectCard,
+                            TiltCard, About, Awards, Lightbox, Contact, Footer,
+                            Magnetic, Reveal, Icons
   styles/global.css         theme, layout, responsive and reduced-motion rules
   test/                     Vitest setup + App tests
 .github/workflows/deploy.yml  tests, builds and deploys dist/ to GitHub Pages
@@ -71,9 +70,9 @@ src/
 - Scroll reveals fade, rise and slightly scale sections once (`whileInView`, ease `cubic-bezier(0.2, 0.8, 0.2, 1)`).
 - Hero lines slide up from a mask, staggered by 0.1s.
 - Project cards tilt in 3D toward the pointer (max 8deg, perspective 1000px) with a soft glare, desktop fine pointers only.
-- Hero circles and the 3D object move with scroll at different speeds (small parallax).
-- Main buttons are magnetic on desktop only; a small lime cursor dot grows over links, buttons and cards.
-- `prefers-reduced-motion` turns off the 3D object, tilt, parallax, magnetic buttons, custom cursor, ticker, floating circles and menu/lightbox motion. The 3D scene is also skipped on small phones and when WebGL is unavailable.
+- The two hero circles (one outline, one solid lime) move with scroll at different speeds (small parallax).
+- Main buttons are magnetic on desktop only. The browser's normal cursor is kept everywhere.
+- `prefers-reduced-motion` turns off tilt, parallax, magnetic buttons, ticker, floating circles and menu/lightbox motion.
 - Real links/buttons, visible focus styles, a skip link, focus trapping and Escape close on the lightbox, and an aria-live contact status.
 
 ## Deployment (GitHub Pages)

@@ -153,6 +153,15 @@ describe('portfolio', () => {
     });
   });
 
+  it('shows the profile photo in the About section', () => {
+    const { container } = render(<App />);
+    const photo = container.querySelector('#about img');
+
+    expect(photo).toBeInTheDocument();
+    expect(photo).toHaveAttribute('src', '/assets/profile.jpg');
+    expect(photo).toHaveAttribute('alt', expect.stringMatching(/abdullah alhar/i));
+  });
+
   it('does not render the 3D hero object when reduced motion is on', () => {
     mediaState.reducedMotion = true;
     const { container } = render(<App />);
