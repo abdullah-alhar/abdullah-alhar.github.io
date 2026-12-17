@@ -37,15 +37,6 @@ export default function Hero() {
     <section className="hero" id="home" ref={sectionRef} aria-labelledby="hero-title">
       <div className="container hero-grid">
         <div className="hero-copy">
-          <motion.p
-            className="hero-pill"
-            initial={reducedMotion ? false : { opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: EASE }}
-          >
-            Open to internships in 2026
-          </motion.p>
-
           <motion.h1
             id="hero-title"
             className="hero-title"
